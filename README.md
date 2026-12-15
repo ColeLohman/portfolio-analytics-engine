@@ -1,5 +1,7 @@
 # Portfolio Analytics Engine
 
+[![Offline checks](https://github.com/ColeLohman/portfolio-analytics-engine/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ColeLohman/portfolio-analytics-engine/actions/workflows/tests.yml)
+
 If I put $50,000 into my account and the balance goes up $50,000, I haven’t made a dime. That’s an easy distinction until you start moving money between accounts, collecting option premiums and sorting through incomplete statements.
 
 I built this walkthrough to show how I separate new capital from investment results, and when I would rather see a blank than a number I can’t defend.
