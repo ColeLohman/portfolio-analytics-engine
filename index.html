@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'">
+<title>Portfolio Analytics Engine | Cobra Investments</title>
+<link rel="stylesheet" href="desk.css">
+<script defer src="books.js"></script><script defer src="desk.js"></script>
+</head>
+<body>
+<header><div class="wrap mast">
+<div class="brand"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="22" fill="none" stroke="#e9c786" stroke-width="6" stroke-dasharray="123 16" transform="rotate(-60 28 28)"/><circle cx="28" cy="28" r="22" fill="none" stroke="#332910" stroke-width="3" stroke-dasharray="1 4" transform="rotate(-60 28 28)"/><path d="M20 5Q27 0 37 8L29 12 20 10Z" fill="#e9c786"/><circle cx="30" cy="7" r="1.2"/><text x="28" y="34" fill="white" text-anchor="middle" font-size="17">LD</text></svg>Cobra Investments</div>
+<nav><button data-tab="summary">Overview</button><button data-tab="analysis">Attribution</button><button data-tab="journal">Ledger</button><button data-tab="audit">Data integrity</button></nav>
+<small class="tag">Synthetic data</small>
+</div></header>
+<main class="wrap">
+<div class="heading"><div><small>THE LOH-DOWN &nbsp; / &nbsp; FINANCIAL ENGINEERING</small>
+<h1>Portfolio Analytics</h1><div class="subtitle">Core + Reserve &nbsp; · &nbsp; Jan 2025 to Jan 2026 &nbsp; · &nbsp; USD</div></div>
+<div class="controls"><button id="reset">Reset</button><button id="lab">Run experiment <span>↗</span></button></div></div>
+<div id="notice" role="status"></div>
+<section id="kpis"></section>
+<section id="summary">
+<article id="compare" hidden></article>
+<div class="grid">
+<article class="graph"><div class="line"><h2>Performance</h2><div class="switch"><button data-view="returns">Return</button><button data-view="values">Value</button><button data-view="risk">Drawdown</button></div></div>
+<div id="legend"></div>
+<div id="plot"></div><div id="readout" aria-live="polite"></div></article>
+<article><div class="line"><h2>Allocation</h2><small>Closing</small></div><div id="allocation"></div></article>
+</div>
+<div class="grid bottom">
+<article><div class="line"><h2>Holdings</h2><button class="text" data-jump="analysis">View attribution →</button></div><div id="positions"></div></article>
+<article class="bridge"><small>CHANGE IN VALUE</small><h2>Where did it come from?</h2><div id="bridge"></div></article>
+</div></section>
+<section id="analysis" hidden><div class="grid">
+<article><h2>Profit attribution</h2><p>Dollar contribution, including dividends and realized gains. Select a holding to inspect its remaining lots.</p><div id="attribution"></div></article>
+<article><h2>Dividend income</h2><div id="income"></div></article></div><article><h2>Accounting breakdown</h2><div id="decomp"></div></article></section>
+<section id="journal" hidden><div class="grid"><article><h2>Transaction history</h2><div id="events"></div></article>
+<article><h2>Account cash</h2><div id="cash"></div><h2>Valuation record</h2><div id="observations"></div></article></div></section>
+<section id="audit" hidden><article><h2>Data integrity</h2><p>Change one input at a time. See what still reconciles and what must stay unavailable.</p><div id="checks"></div></article>
+<article><h2>Test an exception</h2><div id="faults"></div></article></section>
+<footer><span>COBRA INVESTMENTS &nbsp; / &nbsp; PORTFOLIO ANALYTICS ENGINE</span><button class="text" id="method">Methods &amp; limitations ↗</button></footer>
+</main>
+<dialog id="drawer"><form method="dialog"><button aria-label="Close">×</button></form><div id="content"></div></dialog>
+</body></html>
