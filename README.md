@@ -2,6 +2,8 @@
 
 [![Offline checks](https://github.com/ColeLohman/portfolio-analytics-engine/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ColeLohman/portfolio-analytics-engine/actions/workflows/tests.yml)
 
+[Project map](https://github.com/ColeLohman) · [Engineering Notes](https://colelohman.github.io/loh-down-command-center/case-studies/) · [Release history](CHANGELOG.md)
+
 If I put $50,000 into my account and the balance goes up $50,000, I haven’t made a dime. That’s an easy distinction until you start moving money between accounts, collecting option premiums and sorting through incomplete statements.
 
 I built this walkthrough to show how I separate new capital from investment results, and when I would rather see a blank than a number I can’t defend.
@@ -50,3 +52,9 @@ Opening holdings start at cost. Dividend cash stays uninvested. FIFO removes the
 - Intermediate gaps block linked performance, not endpoint profit. A missing closing mark blocks valuation. Missing basis blocks affected gain attribution, not the observed account balance. Duplicate trade IDs are rejected before posting.
 
 This is a bounded demonstration, not a general tax ledger or option pricer. It excludes fees, taxes, withdrawals, option exercise and assignment, foreign exchange and live feeds.
+
+## Engineering in practice
+
+[The Difference Between Refreshing a Dashboard and Refreshing the Data](https://colelohman.github.io/loh-down-command-center/case-studies/refreshing-the-data.html) · Why recalculating a portfolio should not advance the last confirmed account read.
+
+These notes describe the private system. This repository uses fictional examples.

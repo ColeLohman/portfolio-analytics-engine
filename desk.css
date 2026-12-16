@@ -85,3 +85,8 @@ article{padding:16px}#kpis{grid-template-columns:1fr 1fr;padding:0}
 #plot svg{height:235px}dialog{padding:20px}.pair{font-size:14px}
 }
 @media(max-width:380px){nav button{padding:0 4px;font-size:11px}.brand{font-size:16px}.mast{gap:6px}.tag{letter-spacing:0}.switch button{padding:7px}}
+.ld-links{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px;background:#103437;color:#fff9e9;padding:18px 22px;border-radius:12px;margin:28px 0 14px;font:600 14px/1.5 Helvetica,sans-serif}
+.ld-links strong{font:21px Georgia,serif;margin-right:auto;color:#f5c67d}
+.ld-links a{color:#f8fcf8;text-decoration:underline;text-underline-offset:4px;font-size:14px}
+.ld-links a:hover{color:#f5c67d}
+@media(max-width:620px){.ld-links strong{width:100%}.ld-links{gap:12px 18px}}
